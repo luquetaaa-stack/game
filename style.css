@@ -1,0 +1,77 @@
+body{
+    background-color: black;
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#playerA{
+    position: absolute;
+    left: 5%;
+    top: 40%;
+    width: 50px;
+    height: 200px;
+    background-color: green;
+    border-radius: 10px;
+}
+
+@keyframes bounce {
+  0% {
+    top: 100%;
+    transform: translateY(-100%);
+  }
+  50% {
+    top: 0;
+    transform: translateY(0);
+  }
+  100% {
+    top: 100%;
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes runRight {
+  0% {
+    left: 6%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+@keyframes runLeft {
+  0% {
+    left: 90%;
+  }
+  100% {
+    left: -10%;
+  }
+}
+
+#ball{
+    position: absolute;
+    left: 47.5%;
+    top: 47.5%;
+    width: 50px;
+    height: 50px;
+    background-color: yellow;
+    border-radius: 50%;
+}
+
+#ball.right{
+    animation: bounce 3s linear infinite,runRight 6s linear infinite;
+}
+
+#ball.left{
+    animation: bounce 3s linear infinite,runLeft 6s linear infinite;
+}
+
+#playerB{
+    position: absolute;
+    left: 92.5%;
+    top: 40%;
+    width: 50px;
+    height: 200px;
+    background-color: red;
+    border-radius: 10px;
+}
